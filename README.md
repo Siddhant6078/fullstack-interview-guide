@@ -1,6 +1,6 @@
 # Senior Python & Full-Stack AI Engineer Interview Preparation
 
-A structured interview-revision repository with **12 parts and 157 questions**, from Python fundamentals through backend engineering, system design, and AI application development.
+A structured interview-revision repository with **14 parts and 187 questions**, from Python fundamentals through backend engineering, system design, and AI application development.
 
 The guides emphasize detailed explanations, Python examples, production scenarios, trade-offs, and architecture decisions.
 
@@ -20,12 +20,14 @@ The guides emphasize detailed explanations, Python examples, production scenario
 | 10 | Testing & Code Quality | 130–137 | [Open guide](parts/10-testing-and-code-quality/README.md) |
 | 11 | System Design & Architecture | 138–147 | [Open guide](parts/11-system-design-and-architecture/README.md) |
 | 12 | Python + AI Engineering | 148–157 | [Open guide](parts/12-python-and-ai-engineering/README.md) |
+| 13 | Node.js Backend Engineering | 158–172 | [Open guide](parts/13-nodejs/README.md) |
+| 14 | MongoDB & Document Database Engineering | 173–187 | [Open guide](parts/14-mongodb/README.md) |
 
 ## Recommended sequence
 
 1. **Parts 01–06:** Master Python, OOP, concurrency, exceptions, and coding/DSA.
 2. **Parts 07–10:** Practise FastAPI, Django/DRF, databases, and testing by building APIs.
-3. **Parts 11–12:** Practise senior-level architecture, system design, RAG, agents, tool calling, streaming, and evaluation.
+3. **Parts 11–12:** Practise senior-level architecture, system design, RAG, agents, tool calling, streaming, and evaluation.\n4. **Parts 13–14:** Revise Node.js runtime internals, APIs, performance, security, MongoDB modeling, indexes, aggregation, replication, sharding, and transactions.
 
 For each question, practise a five-part answer: definition, how it works, example, production use, and trade-offs. Type code snippets yourself and test edge cases.
 
@@ -56,7 +58,7 @@ For each question, practise a five-part answer: definition, how it works, exampl
     ├── 09-databases-sql-and-orm/
     ├── 10-testing-and-code-quality/
     ├── 11-system-design-and-architecture/
-    └── 12-python-and-ai-engineering/
+    ├── 12-python-and-ai-engineering/\n    ├── 13-nodejs/\n    └── 14-mongodb/
 ```
 
 ## Notes
