@@ -15,7 +15,9 @@ Use this file to track confidence and revision dates.
 | 09 | Databases, SQL & ORM (Q118–129) | [ ] | [ ] | [ ] |  |  |
 | 10 | Testing & Code Quality (Q130–137) | [ ] | [ ] | [ ] |  |  |
 | 11 | System Design & Architecture (Q138–147) | [ ] | [ ] | [ ] |  |  |
-| 12 | Python + AI Engineering (Q148–157) | [ ] | [ ] | [ ] |  |  |\n| 13 | Node.js Backend Engineering (Q158–172) | [ ] | [ ] | [ ] |  |  |\n| 14 | MongoDB & Document Database Engineering (Q173–187) | [ ] | [ ] | [ ] |  |  |
+| 12 | Python + AI Engineering (Q148–157) | [ ] | [ ] | [ ] |  |  |
+| 13 | Node.js Backend Engineering (Q158–172) | [ ] | [ ] | [ ] |  |  |
+| 14 | MongoDB & Document Database Engineering (Q173–187) | [ ] | [ ] | [ ] |  |  |
 
 ## Weak-topic log
 
